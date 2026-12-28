@@ -60,7 +60,14 @@ Open an issue and say which system you use, which version, and what you did just
 
 ## Credits
 
-Redux III is a changed version of **[Redux II](https://github.com/batzpup/Redux-II-Patch)** by Clovis, patch by batzpup (version 1.0.2), published under the GNU General Public License, version 3.
+Redux III stands on years of work by the people who modded this game before us. Thank you!
+
+- **[Redux II](https://github.com/batzpup/Redux-II-Patch)**, the mod Redux III is built on: [Clovis](https://www.youtube.com/@ClovissenpaiDotR), patch published by [batzpup](https://github.com/batzpup)
+- **[All Cards Mod](https://www.youtube.com/watch?v=uPyH5HiRlwg)**, whose changes are part of Redux II: Clovis
+- **[DotR Redux](https://archive.org/details/dotr-redux)**, the original: design by Clovis and [hippochan](https://github.com/rjoken), modding tools by hippochan and [Blayr](https://github.com/Blayr), special thanks to [GenericMadScientist](https://github.com/GenericMadScientist)
+- **Tools and research for modding the game:** [batzpup](https://github.com/batzpup/DotrModdingToolRedux) and [Blayr](https://github.com/Blayr/DOTR-Modding-Tool) (modding tools), [hippochan](https://github.com/rjoken/DOTRMap) (map editor), [LordMewtwo73](https://github.com/LordMewtwo73/YGO-DOTR-Text-Editor) (text editor), [GenericMadScientist](https://github.com/GenericMadScientist/DotR-Documentation) (how the game works inside)
+
+Redux III is a changed version of Redux II 1.0.2, which is published under the GNU General Public License, version 3.  
 The game runs on [PCSX2](https://pcsx2.net), free software under the GNU General Public License, version 3 ([source of the version used](https://github.com/PCSX2/pcsx2/tree/v2.7.148)).
 
 ## Licence and source
