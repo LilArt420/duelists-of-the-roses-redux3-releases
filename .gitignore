@@ -1,0 +1,9 @@
+# never in here: game discs, BIOS files, saves, the release key
+*.iso
+*.bin
+*.rom0
+*.ps2
+*.p2s
+*.key
+release_key
+.DS_Store
